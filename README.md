@@ -12,5 +12,5 @@
 
 ---
 
-## ⭐️ 精选项目
-[⭐ 9点前 在每天的2000条新闻里，只筛3条跟AI PM有关的](https://github.com/OfferCaptain/before-9)
+## 🔥 精选项目
+[⭐ 9点前](https://github.com/OfferCaptain/before-9)  在每天的2000条新闻里，只筛3条跟AI PM有关的
